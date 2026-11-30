@@ -1,39 +1,40 @@
 ======== 开始检索 北京联通 ========
 从 'ip/北京联通_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 20 个,开始测速（并发 5）······
+连接成功 21 个,开始测速（并发 5）······
 [测速] 221.220.133.111:8012  ->  0.00 B
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] 6.triq.cc:8012  ->  955.44 k
-[测速] fnos.cgproxy.cn:4022  ->  945.39 k
-[测速] 111.196.129.22:20000  ->  493.83 k
-[测速] home.zgnc.fun:8821  ->  1.30 M
-[测速] home.zgnc.fun:8824  ->  1.36 M
+[测速] 6.triq.cc:8012  ->  930.99 k
+[测速] 111.193.236.179:8888  ->  586.78 k
+[测速] fnos.cgproxy.cn:4022  ->  801.31 k
+[测速] guoxue7.3322.org:57022  ->  588.16 k
+[测速] home.zgnc.fun:8821  ->  1.03 M
+[测速] home.zgnc.fun:8824  ->  1.04 M
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] n2.192372.xyz:8888  ->  115.40 k
+[测速] n2.192372.xyz:8888  ->  206.47 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  298.84 k
+[测速] qqdwtypm.f3322.org:64022  ->  580.26 k
+[测速] rt.096096.xyz:61612  ->  937.78 k
 [测速] wuyanjiang.cn:8012  ->  0.00 B
+[测速] superpostmail.3322.org:1193  ->  576.98 k
 [测速] www.49156116.xyz:23234  ->  0.00 B
-[测速] naslmd2.myqnapcloud.com:4022  ->  956.73 k
-[测速] qqdwtypm.f3322.org:64022  ->  423.20 k
-[测速] rt.096096.xyz:61612  ->  950.71 k
-[测速] superpostmail.3322.org:1193  ->  305.05 k
-[测速] www.xiongnas.top:8888  ->  0.00 B
-[测速] triq.cc:8012  ->  952.86 k
-[测速] www.ljun.cc:4022  ->  471.01 k
-[测速] www.photoby.us:28012  ->  497.03 k
-测速完成，共 20 条结果。
+[测速] triq.cc:8012  ->  938.27 k
+[测速] www.ljun.cc:4022  ->  587.35 k
+[测速] www.photoby.us:28012  ->  588.68 k
+[测速] www.xiongnas.top:8888  ->  506.23 k
+测速完成，共 21 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8824     1.36 M
-home.zgnc.fun:8821     1.30 M
-naslmd2.myqnapcloud.com:4022 956.73 k
-6.triq.cc:8012         955.44 k
-triq.cc:8012           952.86 k
-rt.096096.xyz:61612    950.71 k
-fnos.cgproxy.cn:4022   945.39 k
-www.photoby.us:28012   497.03 k
-111.196.129.22:20000   493.83 k
-www.ljun.cc:4022       471.01 k
+home.zgnc.fun:8824     1.04 M
+home.zgnc.fun:8821     1.03 M
+triq.cc:8012           938.27 k
+rt.096096.xyz:61612    937.78 k
+6.triq.cc:8012         930.99 k
+fnos.cgproxy.cn:4022   801.31 k
+www.photoby.us:28012   588.68 k
+guoxue7.3322.org:57022 588.16 k
+www.ljun.cc:4022       587.35 k
+111.193.236.179:8888   586.78 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'
