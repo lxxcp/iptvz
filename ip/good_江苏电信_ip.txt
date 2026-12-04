@@ -1,5 +1,6 @@
 202.8090pc.cn:58888
 49.71.188.2:4022
+58.212.158.88:4022
 980413.xyz:6000
 ali.wxj520.top:8188
 dx.joygala.cn:8118
@@ -14,7 +15,6 @@ st.dhdasheng.cn:8188
 www.922928.de:5888
 www.huijie5421.cn:8800
 www.yzddy.top:8800
-xpshat.i234.me:8188
 xuekuan.site:8088
 xurishangcheng.top:10888
 z.d4p.cn:8000
