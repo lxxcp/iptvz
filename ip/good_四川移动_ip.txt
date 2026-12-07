@@ -1,5 +1,4 @@
 117.176.215.210:24089
 183.222.15.202:4321
 ai.xiaoshudiao.top:10086
-gq.scvip.net.cn:8300
 playerbfq.shangea.top:40064

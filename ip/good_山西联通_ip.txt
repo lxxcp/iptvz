@@ -9,4 +9,3 @@
 60.223.72.254:8003
 60.223.72.254:8004
 flyriven.synology.me:8001
-home.yulei.online:9999
