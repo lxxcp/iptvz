@@ -1,5 +1,4 @@
 111.196.134.194:20000
-221.220.132.15:8012
 6.triq.cc:8012
 fnos.cgproxy.cn:4022
 guoxue7.3322.org:57022
@@ -12,9 +11,7 @@ naslmd2.myqnapcloud.com:4022
 qqdwtypm.f3322.org:64022
 rt.096096.xyz:61612
 superpostmail.3322.org:1193
-thomastian.duckdns.org:8012
 triq.cc:8012
-wuyanjiang.cn:8012
 www.49156116.xyz:23234
 www.ljun.cc:4022
 www.photoby.us:28012
