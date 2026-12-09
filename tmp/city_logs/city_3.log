@@ -1,38 +1,37 @@
 ======== 开始检索 江苏电信 ========
 从 'ip/江苏电信_ip.txt' 读取 IP 并添加到检测列表
 开始连通性检测（并发 50）...
-连接成功 19 个,开始测速（并发 5）······
+连接成功 18 个,开始测速（并发 5）······
 [测速] dx.joygala.cn:8118  ->  0.00 B
-[测速] 980413.xyz:6000  ->  755.30 k
-[测速] 58.212.158.88:4022  ->  146.46 k
-[测速] 202.8090pc.cn:58888  ->  710.33 k
 [测速] ali.wxj520.top:8188  ->  1.02 M
-[测速] h.vanshun.com:8802  ->  778.42 k
-[测速] j1900.silicaite.com:58888  ->  1.01 M
-[测速] mail.ck.wiki:4022  ->  71.41 k
-[测速] j1900.silicaite.top:58888  ->  986.33 k
-[测速] njbobo.com:4022  ->  251.58 k
-[测速] njbobo.mycloudnas.com:4022  ->  53.21 k
-[测速] qh.diaglepm.cn:8333  ->  216.31 k
-[测速] st.dhdasheng.cn:8188  ->  1013.43 k
-[测速] xuekuan.site:8088  ->  0.00 B
+[测速] h.vanshun.com:8802  ->  970.76 k
+[测速] 58.212.158.88:4022  ->  1.03 M
+[测速] j1900.silicaite.com:58888  ->  1.03 M
+[测速] 202.8090pc.cn:58888  ->  681.70 k
+[测速] j1900.silicaite.top:58888  ->  1.02 M
+[测速] njbobo.com:4022  ->  1.02 M
+[测速] st.dhdasheng.cn:8188  ->  1007.52 k
+[测速] mail.ck.wiki:4022  ->  1.02 M
+[测速] qh.diaglepm.cn:8333  ->  654.58 k
+[测速] njbobo.mycloudnas.com:4022  ->  1.03 M
+[测速] www.922928.de:5888  ->  1.03 M
 [测速] z.d4p.cn:8000  ->  0.00 B
-[测速] www.922928.de:5888  ->  182.82 k
-[测速] www.huijie5421.cn:8800  ->  1.00 M
-[测速] www.yzddy.top:8800  ->  1012.23 k
-[测速] xurishangcheng.top:10888  ->  1.02 M
-测速完成，共 19 条结果。
+[测速] www.huijie5421.cn:8800  ->  1.01 M
+[测速] xuekuan.site:8088  ->  977.29 k
+[测速] www.yzddy.top:8800  ->  1010.98 k
+[测速] xurishangcheng.top:10888  ->  1.00 M
+测速完成，共 18 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
+njbobo.mycloudnas.com:4022 1.03 M
+58.212.158.88:4022     1.03 M
+j1900.silicaite.com:58888 1.03 M
+www.922928.de:5888     1.03 M
 ali.wxj520.top:8188    1.02 M
-xurishangcheng.top:10888 1.02 M
-j1900.silicaite.com:58888 1.01 M
-www.huijie5421.cn:8800 1.00 M
-st.dhdasheng.cn:8188   1013.43 k
-www.yzddy.top:8800     1012.23 k
-j1900.silicaite.top:58888 986.33 k
-h.vanshun.com:8802     778.42 k
-980413.xyz:6000        755.30 k
-202.8090pc.cn:58888    710.33 k
+j1900.silicaite.top:58888 1.02 M
+njbobo.com:4022        1.02 M
+mail.ck.wiki:4022      1.02 M
+www.huijie5421.cn:8800 1.01 M
+xurishangcheng.top:10888 1.00 M
 ---------------------------
 江苏电信 测试完成，生成可用文件：'txt/江苏电信.txt'
