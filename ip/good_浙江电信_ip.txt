@@ -1,3 +1,4 @@
+125.123.141.122:44022
 bit.nlmxy.cn:4000
 dootask.nlmxy.cn:4000
 www.kod.nlmxy.cn:4000

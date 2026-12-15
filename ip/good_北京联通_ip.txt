@@ -1,3 +1,4 @@
+111.196.133.116:20000
 6.triq.cc:8012
 fnos.cgproxy.cn:4022
 guoxue7.3322.org:57022
