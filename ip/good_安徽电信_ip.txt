@@ -1,6 +1,7 @@
 114.97.215.99:8888
 202.111.192.14:5146
 chengzhiming.myds.me:4000
+home.pinkfloyd.cn:5000
 nas.191919.xyz:8888
 op.191919.xyz:8888
 wang0910.wang:7000
