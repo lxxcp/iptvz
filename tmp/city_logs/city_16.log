@@ -4,33 +4,33 @@
 连接成功 17 个,开始测速（并发 5）······
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] guoxue7.3322.org:57022  ->  889.12 k
-[测速] 6.triq.cc:8012  ->  948.92 k
-[测速] fnos.cgproxy.cn:4022  ->  823.86 k
-[测速] 111.196.133.116:20000  ->  747.09 k
-[测速] home.zgnc.fun:8821  ->  1.04 M
+[测速] fnos.cgproxy.cn:4022  ->  950.78 k
+[测速] 6.triq.cc:8012  ->  960.46 k
+[测速] guoxue7.3322.org:57022  ->  954.53 k
+[测速] 111.196.133.116:20000  ->  948.52 k
+[测速] home.zgnc.fun:8821  ->  324.65 k
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] home.zgnc.fun:8824  ->  1.03 M
-[测速] rt.096096.xyz:61612  ->  941.49 k
-[测速] naslmd2.myqnapcloud.com:4022  ->  30.34 k
-[测速] superpostmail.3322.org:1193  ->  923.36 k
+[测速] home.zgnc.fun:8824  ->  167.14 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  79.74 k
+[测速] rt.096096.xyz:61612  ->  953.23 k
 [测速] qqdwtypm.f3322.org:64022  ->  0.00 B
-[测速] triq.cc:8012  ->  941.91 k
-[测速] www.49156116.xyz:23234  ->  937.92 k
-[测速] www.ljun.cc:4022  ->  948.79 k
-[测速] www.photoby.us:28012  ->  944.85 k
+[测速] superpostmail.3322.org:1193  ->  950.80 k
+[测速] triq.cc:8012  ->  952.45 k
+[测速] www.49156116.xyz:23234  ->  842.42 k
+[测速] www.ljun.cc:4022  ->  959.58 k
+[测速] www.photoby.us:28012  ->  961.99 k
 测速完成，共 17 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8821     1.04 M
-home.zgnc.fun:8824     1.03 M
-6.triq.cc:8012         948.92 k
-www.ljun.cc:4022       948.79 k
-www.photoby.us:28012   944.85 k
-triq.cc:8012           941.91 k
-rt.096096.xyz:61612    941.49 k
-www.49156116.xyz:23234 937.92 k
-superpostmail.3322.org:1193 923.36 k
-guoxue7.3322.org:57022 889.12 k
+www.photoby.us:28012   961.99 k
+6.triq.cc:8012         960.46 k
+www.ljun.cc:4022       959.58 k
+guoxue7.3322.org:57022 954.53 k
+rt.096096.xyz:61612    953.23 k
+triq.cc:8012           952.45 k
+superpostmail.3322.org:1193 950.80 k
+fnos.cgproxy.cn:4022   950.78 k
+111.196.133.116:20000  948.52 k
+www.49156116.xyz:23234 842.42 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'

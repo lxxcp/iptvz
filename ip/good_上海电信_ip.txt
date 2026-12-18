@@ -8,5 +8,4 @@ cloud.sunrisecom.cn:8888
 cloud.sunrisecom.wang:8888
 home.wscxy.fun:30100
 wsc2007123.myds.me:30100
-www.800128.xyz:62888
 www.rogerxlj.top:9998
