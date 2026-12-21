@@ -1,4 +1,3 @@
-114.97.209.140:8888
 202.111.192.14:5146
 chengzhiming.myds.me:4000
 home.pinkfloyd.cn:5000

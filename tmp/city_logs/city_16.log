@@ -4,33 +4,33 @@
 连接成功 17 个,开始测速（并发 5）······
 [测速] guoxue7.xicp.net:57022  ->  0.00 B
 [测速] happylive.asuscomm.com:8888  ->  0.00 B
-[测速] fnos.cgproxy.cn:4022  ->  945.38 k
-[测速] 6.triq.cc:8012  ->  959.10 k
-[测速] 111.196.133.116:20000  ->  947.94 k
-[测速] guoxue7.3322.org:57022  ->  941.11 k
-[测速] home.zgnc.fun:8821  ->  1.26 M
+[测速] 111.196.133.116:20000  ->  718.94 k
+[测速] 6.triq.cc:8012  ->  832.26 k
+[测速] fnos.cgproxy.cn:4022  ->  722.38 k
+[测速] guoxue7.3322.org:57022  ->  929.89 k
+[测速] home.zgnc.fun:8821  ->  1.01 M
 [测速] thomastian.duckdns.org:8012  ->  0.00 B
-[测速] home.zgnc.fun:8824  ->  1.23 M
-[测速] naslmd2.myqnapcloud.com:4022  ->  953.85 k
+[测速] home.zgnc.fun:8824  ->  1004.23 k
+[测速] naslmd2.myqnapcloud.com:4022  ->  102.96 k
+[测速] rt.096096.xyz:61612  ->  872.70 k
 [测速] qqdwtypm.f3322.org:64022  ->  0.00 B
-[测速] superpostmail.3322.org:1193  ->  956.91 k
-[测速] rt.096096.xyz:61612  ->  950.65 k
-[测速] triq.cc:8012  ->  950.78 k
-[测速] www.49156116.xyz:23234  ->  948.06 k
-[测速] www.ljun.cc:4022  ->  957.23 k
-[测速] www.photoby.us:28012  ->  956.51 k
+[测速] superpostmail.3322.org:1193  ->  809.85 k
+[测速] triq.cc:8012  ->  840.29 k
+[测速] www.49156116.xyz:23234  ->  918.43 k
+[测速] www.ljun.cc:4022  ->  885.34 k
+[测速] www.photoby.us:28012  ->  897.38 k
 测速完成，共 17 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-home.zgnc.fun:8821     1.26 M
-home.zgnc.fun:8824     1.23 M
-6.triq.cc:8012         959.10 k
-www.ljun.cc:4022       957.23 k
-superpostmail.3322.org:1193 956.91 k
-www.photoby.us:28012   956.51 k
-naslmd2.myqnapcloud.com:4022 953.85 k
-triq.cc:8012           950.78 k
-rt.096096.xyz:61612    950.65 k
-www.49156116.xyz:23234 948.06 k
+home.zgnc.fun:8821     1.01 M
+home.zgnc.fun:8824     1004.23 k
+guoxue7.3322.org:57022 929.89 k
+www.49156116.xyz:23234 918.43 k
+www.photoby.us:28012   897.38 k
+www.ljun.cc:4022       885.34 k
+rt.096096.xyz:61612    872.70 k
+triq.cc:8012           840.29 k
+6.triq.cc:8012         832.26 k
+superpostmail.3322.org:1193 809.85 k
 ---------------------------
 北京联通 测试完成，生成可用文件：'txt/北京联通.txt'
