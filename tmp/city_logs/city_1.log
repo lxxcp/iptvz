@@ -3,19 +3,19 @@
 开始连通性检测（并发 50）...
 连接成功 6 个,开始测速（并发 5）······
 [测速] www.tangtuanpp.fun:4000  ->  0.00 B
-[测速] bit.nlmxy.cn:4000  ->  578.17 k
-[测速] www.kod.nlmxy.cn:4000  ->  623.73 k
-[测速] dootask.nlmxy.cn:4000  ->  603.19 k
-[测速] zjhuct.synology.me:8881  ->  1.05 M
-[测速] www.nlmxy.cn:4000  ->  527.06 k
+[测速] www.nlmxy.cn:4000  ->  250.13 k
+[测速] dootask.nlmxy.cn:4000  ->  147.02 k
+[测速] zjhuct.synology.me:8881  ->  1.04 M
+[测速] bit.nlmxy.cn:4000  ->  226.84 k
+[测速] www.kod.nlmxy.cn:4000  ->  201.30 k
 测速完成，共 6 条结果。
 测速结果排序
 ----- 测速排行（前10）-----
-zjhuct.synology.me:8881 1.05 M
-www.kod.nlmxy.cn:4000  623.73 k
-dootask.nlmxy.cn:4000  603.19 k
-bit.nlmxy.cn:4000      578.17 k
-www.nlmxy.cn:4000      527.06 k
+zjhuct.synology.me:8881 1.04 M
+www.nlmxy.cn:4000      250.13 k
+bit.nlmxy.cn:4000      226.84 k
+www.kod.nlmxy.cn:4000  201.30 k
+dootask.nlmxy.cn:4000  147.02 k
 www.tangtuanpp.fun:4000 0.00 B
 ---------------------------
 浙江电信 测试完成，生成可用文件：'txt/浙江电信.txt'
