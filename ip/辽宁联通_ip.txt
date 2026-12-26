@@ -4,4 +4,5 @@
 101.wifi98.com:9004
 101.wifi98.com:9008
 101.wifi98.com:9009
+119.118.148.239:8089
 itv.ghwxhouse.com:8089
